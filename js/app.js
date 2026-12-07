@@ -848,7 +848,7 @@ function resultScreen() {
       <p class="kicker">${esc(p.name)} · ${esc(catName(q.category))}</p>
       <h2>${res.ok ? esc(t("correct")) : esc(t("wrong"))}</h2>
       <p>${esc(bi(q.q))}</p>
-      <p><strong>${esc(bi(q.options[q.answer]))}</strong></p>
+      <p><strong>${esc(t("right"))}: ${esc(bi(q.options[q.answer]))}</strong></p>
       ${res.ok ? "" : `<p>${esc(t("savedLearn"))}</p><p class="sub">${esc(bi(q.hint))}</p>`}
       <p class="sub">${esc(t("brain"))} ${esc(t("hole")).toLowerCase()}: ${brain}</p>
     </article>
@@ -1244,7 +1244,7 @@ async function boot() {
     try {
       await navigator.serviceWorker.register("./sw.js");
       await navigator.serviceWorker.ready;
-      const cache = await caches.open("fairway-beats-v2");
+      const cache = await caches.open("fairway-beats-v3");
       const hit = await cache.match("./questions.json");
       offlineReady = Boolean(hit);
       if (screen === "home") render();

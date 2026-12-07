@@ -1,4 +1,4 @@
-const CACHE = "fairway-beats-v2";
+const CACHE = "fairway-beats-v3";
 const ASSETS = [
   "./",
   "./index.html",
