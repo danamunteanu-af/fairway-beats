@@ -127,7 +127,7 @@ export function generatedQuestions() {
       capEn,
       capPt,
       capWrong,
-      `Look up the capital of ${pt}.`,
+      `Look up the capital of ${en.replace(/^the /, "")}.`,
       `Procura a capital ${ptOf}.`
     ));
     const countryWrong = wrongFrom(PLACES, index, 1, 1).map((pair, i) => {
@@ -170,7 +170,7 @@ export function generatedQuestions() {
       contEn,
       contPt,
       contWrongs,
-      `Look up the continent of ${pt}.`,
+      `Look up the continent of ${en.replace(/^the /, "")}.`,
       `Procura o continente ${ptOf}.`
     ));
   });
